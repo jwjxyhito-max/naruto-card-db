@@ -122,6 +122,7 @@ export default async function Home(){
     <a href="https://jakusha-no-tatakai.com/naruto-old-card-guide/"><div><small>IDENTIFICATION</small><b>旧NARUTOカードの見分け方</b></div><span aria-hidden="true">↗</span></a>
     <a href="https://jakusha-no-tatakai.com/naruto-kyu-card-souba/"><div><small>MARKET RECORDS</small><b>NARUTO旧カードの相場記録</b></div><span aria-hidden="true">↗</span></a>
     <a href="https://jakusha-no-tatakai.com/ags-grading-psa-comparison-guide/"><div><small>GRADING GUIDE</small><b>トレカ鑑定の出し方</b></div><span aria-hidden="true">↗</span></a>
+    <a href="https://kaitori-navi-wine.vercel.app/naruto.html" target="_blank" rel="noopener noreferrer"><div><small>BUYBACK PRICES</small><b>NARUTOカードの買取価格を店舗別に比較</b></div><span aria-hidden="true">↗</span></a>
    </div>
   </section>
   <aside className="homeAbout"><h2>確認できたことを、積み重ねる。</h2><p>収録情報・実売・分析・予測を分け、未確認の情報は「不明」と表示します。各カードの詳細から参照資料を確認できます。</p><VisitCounter/></aside>
