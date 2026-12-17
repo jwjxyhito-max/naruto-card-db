@@ -180,6 +180,8 @@ export default async function Page({params}){
 
    <div className="miniLinks">
     <a href={cardDetailBlogUrl(c.id)} target="_blank" rel="noopener">実際の成約価格をまとめて見る ↗</a>
+    <a href="https://kaitori-navi-wine.vercel.app/naruto.html" target="_blank" rel="noopener">NARUTOカードの買取価格・相場まとめ（トレカ買取価格DB） ↗</a>
+    <a href="https://souba.jakusha-no-tatakai.com/category/tcg" target="_blank" rel="noopener">トレカのフリマ実売相場（フリマ相場ジャパン） ↗</a>
    </div>
 
    <div id="analysis" className="anchorTarget"></div>
