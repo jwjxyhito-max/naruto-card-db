@@ -100,6 +100,7 @@ export default function RootLayout({children}){
    <p>非公式ファンデータベース。現在出品・SOLD・分析・予測を分けて掲載しています。</p>
    <p><a href={footerBlogUrl()}>ブログ（弱者には弱者の戦い方） ↗</a></p>
    <p><a href="https://toreka-chusen-web.vercel.app/" target="_blank" rel="noopener noreferrer">トレカ抽選ナビ｜新作トレカの抽選・申込締切をチェック ↗</a></p>
+   <p><a href="https://naruto-uranoura-navi.vercel.app/" target="_blank" rel="noopener noreferrer">NARUTO裏の裏ナビ｜新カードゲームのルール・リーダー・イベント ↗</a></p>
    <p className="affiliateNote">Amazonのアソシエイトとして、NARUTO CARD DATABASEは適格販売により収入を得ています。</p>
   </div></footer>
  </body></html>
